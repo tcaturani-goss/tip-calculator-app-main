@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+  <title>Frontend Mentor | Tip calculator app</title>
+  <link rel="stylesheet" type="text/css" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<main>
+  <div class="splitter-title-text-container">
+    <h1 class="top-splitter-text">SPLI</h1>
+    <h1 class="bottom-splitter-text">TTER</h1>
+  </div>
+  <div class="main-calculator-container">
+    <section aria-labelledby="calculator-heading">
+      <form id="calculator" class="calculator-form">
+        <div class="bill-container">
+          <label for="bill">Bill</label>
+          <div class="input-wrapper">
+            <img src="./icon-dollar.svg" alt="Dollar Icon" />
+            <input type="number" id="bill" name="bill" placeholder="0" min="0" />
+          </div>
+        </div>
+
+        <fieldset class="tip-container">
+          <legend>Select Tip %</legend>
+
+          <div class="tip-buttons">
+            <button type="button" class="tip-button">5%</button>
+            <button type="button" class="tip-button">10%</button>
+            <button type="button" class="tip-button">15%</button>
+            <button type="button" class="tip-button">25%</button>
+            <button type="button" class="tip-button">50%</button>
+            <label for="customInput" class="visiually-hidden">Custom tip percentage</label>
+            <input type="number" placeholder="Custom" min="0" id="customInput" class="custom-input">
+          </div>
+        </fieldset>
+
+        <div class="people-container">
+          <label for="people">Number of People</label>
+          <div class="input-wrapper">
+            <img src="./icon-person.svg" alt="Person Icon" />
+            <input type="number" id="people" name="people" placeholder="0" min="0" required />
+          </div>
+        </div>
+      </form>
+    </section>
+  
+    <section aria-labelledby="results-heading">
+      <div class="results-container">
+        <div class="tip-total-result-container">
+          <div>
+            <h2>Tip Amount</h2>
+            <p class="person-text">/ person</p>
+          </div>
+          <p id="tip-amount" class="result-amount">$0.00</p>
+        </div>
+        <div class="tip-total-result-container">
+          <div>
+            <h2>Total</h2>
+            <p class="person-text">/ person</p>
+          </div>
+          <p id="total" class="result-amount">$0.00</p>
+        </div>
+        <button type="button" id="reset" class="reset-btn">RESET</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
